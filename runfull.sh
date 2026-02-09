@@ -1,3 +1,4 @@
+./run_coin_batch.sh 09184
 ./run_coin_batch.sh 23876
 ./run_coin_batch.sh 23878
 ./run_coin_batch.sh 23879

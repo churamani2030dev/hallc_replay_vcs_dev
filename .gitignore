@@ -27,4 +27,5 @@ scratch
 # Symbolic links
 hcana
 
-.vscode/
+.vscode/cache/
+cache.BAD_*/

@@ -60,6 +60,15 @@ g_ctp_trigdet_filename    = "PARAM/TRIG/tcoin_spring19.param"
 
 # ----- ****************** --------
 # ----- ****************** --------
+
+# -----------------------------
+# Run dependent SHMS/HMS CAL params for legacy runs (e.g. VCS 9184)
+# -----------------------------
+9184-9184
+g_ctp_pcal_calib_filename = "PARAM/SHMS/CAL/pcal_calib_3p632gev_8p110deg_rsidis.param"
+g_ctp_hcal_calib_filename = "PARAM/HMS/CAL/hcal_calib_3p642gev_16p755deg_rsidis.param"
+
+
 # Beginning of R-SIDIS (Summer 2025)
 # ----- ****************** --------
 # ----- ****************** --------
